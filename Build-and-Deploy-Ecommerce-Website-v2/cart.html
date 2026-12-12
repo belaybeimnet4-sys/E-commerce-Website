@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Magi Ecommerce | Shopping Cart</title>
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <section id="header">
+      <a href="index.html"><img src="img/logo.png" class="logo" alt="Magi Ecommerce Logo" /></a>
+      <div>
+        <ul id="navbar">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li id="lg-bag">
+            <a class="active" href="cart.html" aria-label="Shopping Bag">
+              <i class="far fa-shopping-bag"></i>
+              <span class="bag-count">0</span>
+            </a>
+          </li>
+          <li><a href="#" id="close" aria-label="Close Menu"><i class="far fa-times"></i></a></li>
+        </ul>
+      </div>
+      <div id="mobile">
+        <a class="active" href="cart.html" aria-label="Shopping Bag">
+          <i class="far fa-shopping-bag"></i>
+          <span class="bag-count">0</span>
+        </a>
+        <i id="bar" class="fas fa-outdent" role="button" tabindex="0" aria-label="Open Menu"></i>
+      </div>
+    </section>
+
+    <section id="page-header" class="about-header">
+      <h2>#cart</h2>
+      <p>Add your coupon code &amp; SAVE up to 20%!</p>
+    </section>
+
+    <section id="cart" class="section-p1">
+      <table width="100%">
+        <thead>
+          <tr>
+            <td>Remove</td>
+            <td>Image</td>
+            <td>Product</td>
+            <td>Price</td>
+            <td>Quantity</td>
+            <td>Subtotal</td>
+          </tr>
+        </thead>
+        <tbody id="cartTableBody">
+          <!-- Populated dynamically by script.js -->
+        </tbody>
+      </table>
+    </section>
+
+    <section id="cart-add" class="section-p1">
+      <div id="coupon">
+        <h3>Apply Coupon</h3>
+        <div>
+          <input type="text" id="couponInput" placeholder="Enter coupon (SAVE10 or MAGI20)" aria-label="Coupon Code" />
+          <button type="button" class="normal" id="applyCouponBtn">Apply</button>
+        </div>
+        <p id="couponFeedback" class="form-status" role="status" aria-live="polite"></p>
+      </div>
+
+      <div id="subtotal">
+        <h3>Cart Totals</h3>
+        <table>
+          <tr>
+            <td>Cart Subtotal</td>
+            <td id="cartSubtotalCell">$0.00</td>
+          </tr>
+          <tr>
+            <td>Discount</td>
+            <td id="cartDiscountCell">-$0.00</td>
+          </tr>
+          <tr>
+            <td>Shipping</td>
+            <td>Free</td>
+          </tr>
+          <tr>
+            <td><strong>Total</strong></td>
+            <td><strong id="cartTotalCell">$0.00</strong></td>
+          </tr>
+        </table>
+        <button type="button" class="normal" id="proceedCheckoutBtn">Proceed to checkout</button>
+        <p id="checkoutStatus" class="form-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <footer class="section-p1">
+      <div class="col">
+        <img class="logo" src="img/logo.png" alt="Magi Ecommerce Logo" />
+        <h4>Contact</h4>
+        <p><strong>Address: </strong>562 Wellington Road, Street 32, Hossana</p>
+        <p><strong>Phone: </strong>+251 993 426 226</p>
+        <p><strong>Hours: </strong>10:00 - 18:00, Mon - Sat</p>
+        <div class="follow">
+          <h4>Follow us</h4>
+          <div class="icon">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <h4>About</h4>
+        <a href="about.html">About Us</a>
+        <a href="about.html">Delivery Information</a>
+        <a href="about.html">Privacy Policy</a>
+        <a href="about.html">Terms &amp; Conditions</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="col">
+        <h4>My Account</h4>
+        <a href="contact.html">Sign In</a>
+        <a href="cart.html">View Cart</a>
+        <a href="shop.html">My Wishlist</a>
+        <a href="cart.html">Track My Order</a>
+        <a href="contact.html">Help</a>
+      </div>
+      <div class="col install">
+        <h4>Install App</h4>
+        <p>From App Store or Google Play</p>
+        <div class="row">
+          <img src="img/pay/app.jpg" alt="Download on the App Store" />
+          <img src="img/pay/play.jpg" alt="Get it on Google Play" />
+        </div>
+        <p>Secured Payment Gateways</p>
+        <img src="img/pay/pay.png" alt="Accepted Payment Methods" />
+      </div>
+      <div class="copyright">
+        <p>&copy; 2026, Magi etc - HTML CSS Ecommerce Template</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

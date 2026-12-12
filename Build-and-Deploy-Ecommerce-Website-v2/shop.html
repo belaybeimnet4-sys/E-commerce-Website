@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Magi Ecommerce | Shop</title>
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <section id="header">
+      <a href="index.html"><img src="img/logo.png" class="logo" alt="Magi Ecommerce Logo" /></a>
+      <div>
+        <ul id="navbar">
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="shop.html">Shop</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li id="lg-bag">
+            <a href="cart.html" aria-label="Shopping Bag">
+              <i class="far fa-shopping-bag"></i>
+              <span class="bag-count">0</span>
+            </a>
+          </li>
+          <li><a href="#" id="close" aria-label="Close Menu"><i class="far fa-times"></i></a></li>
+        </ul>
+      </div>
+      <div id="mobile">
+        <a href="cart.html" aria-label="Shopping Bag">
+          <i class="far fa-shopping-bag"></i>
+          <span class="bag-count">0</span>
+        </a>
+        <i id="bar" class="fas fa-outdent" role="button" tabindex="0" aria-label="Open Menu"></i>
+      </div>
+    </section>
+
+    <section id="page-header">
+      <h2>#stayhome</h2>
+      <p>Save more with coupons &amp; up to 70% off!</p>
+    </section>
+
+    <section class="product1 section-p1">
+      <div class="shop-toolbar">
+        <input type="search" id="shopSearch" placeholder="Search shirts, brands, styles..." aria-label="Search products" />
+        <div class="shop-filters">
+          <button type="button" class="filter-chip active" data-filter="all">All (16)</button>
+          <button type="button" class="filter-chip" data-filter="featured">Featured</button>
+          <button type="button" class="filter-chip" data-filter="new">New Arrivals</button>
+        </div>
+      </div>
+
+      <div class="pro-container" id="shopProductGrid">
+        <div class="pro" data-product-id="f1" data-group="featured">
+          <img src="img/products/f1.jpg" alt="Cartoon Astronaut T-Shirt" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Cartoon Astronaut T-Shirt</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$78</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Cartoon Astronaut T-Shirt to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="f2" data-group="featured">
+          <img src="img/products/f2.jpg" alt="Tropical Botanical Shirt" />
+          <div class="des">
+            <span>zara</span>
+            <h5>Tropical Botanical Shirt</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$64</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Tropical Botanical Shirt to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="f3" data-group="featured">
+          <img src="img/products/f3.jpg" alt="Vintage Floral Summer Shirt" />
+          <div class="des">
+            <span>hm</span>
+            <h5>Vintage Floral Summer Shirt</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$58</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Vintage Floral Summer Shirt to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="f4" data-group="featured">
+          <img src="img/products/f4.jpg" alt="Cherry Blossom Linen Shirt" />
+          <div class="des">
+            <span>uniqlo</span>
+            <h5>Cherry Blossom Linen Shirt</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$72</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Cherry Blossom Linen Shirt to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="f5" data-group="featured">
+          <img src="img/products/f5.jpg" alt="Midnight Rose Camp Shirt" />
+          <div class="des">
+            <span>polo</span>
+            <h5>Midnight Rose Camp Shirt</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$68</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Midnight Rose Camp Shirt to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="f6" data-group="featured">
+          <img src="img/products/f6.jpg" alt="Colorblock Corduroy Overshirt" />
+          <div class="des">
+            <span>levi's</span>
+            <h5>Colorblock Corduroy Overshirt</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$89</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Colorblock Corduroy Overshirt to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="f7" data-group="featured">
+          <img src="img/products/f7.jpg" alt="Embroidered Linen Trousers" />
+          <div class="des">
+            <span>mango</span>
+            <h5>Embroidered Linen Trousers</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$82</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Embroidered Linen Trousers to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="f8" data-group="featured">
+          <img src="img/products/f8.jpg" alt="Relaxed Printed Tunic Top" />
+          <div class="des">
+            <span>zara</span>
+            <h5>Relaxed Printed Tunic Top</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$59</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Relaxed Printed Tunic Top to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="n1" data-group="new">
+          <img src="img/products/n1.jpg" alt="Sky Blue Mandarin Shirt" />
+          <div class="des">
+            <span>massimo</span>
+            <h5>Sky Blue Mandarin Shirt</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$74</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Sky Blue Mandarin Shirt to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="n2" data-group="new">
+          <img src="img/products/n2.jpg" alt="Micro-Check Oxford Shirt" />
+          <div class="des">
+            <span>ralph</span>
+            <h5>Micro-Check Oxford Shirt</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$79</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Micro-Check Oxford Shirt to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="n3" data-group="new">
+          <img src="img/products/n3.jpg" alt="Crisp White Poplin Shirt" />
+          <div class="des">
+            <span>uniqlo</span>
+            <h5>Crisp White Poplin Shirt</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$69</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Crisp White Poplin Shirt to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="n4" data-group="new">
+          <img src="img/products/n4.jpg" alt="Urban Utility Short-Sleeve" />
+          <div class="des">
+            <span>adidas</span>
+            <h5>Urban Utility Short-Sleeve</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$65</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Urban Utility Short-Sleeve to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="n5" data-group="new">
+          <img src="img/products/n5.jpg" alt="Classic Chambray Denim Shirt" />
+          <div class="des">
+            <span>levi's</span>
+            <h5>Classic Chambray Denim Shirt</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$85</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Classic Chambray Denim Shirt to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="n6" data-group="new">
+          <img src="img/products/n6.jpg" alt="Tailored Chino Shorts" />
+          <div class="des">
+            <span>hm</span>
+            <h5>Tailored Chino Shorts</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$54</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Tailored Chino Shorts to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="n7" data-group="new">
+          <img src="img/products/n7.jpg" alt="Camel Utility Workshirt" />
+          <div class="des">
+            <span>carhartt</span>
+            <h5>Camel Utility Workshirt</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$88</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Camel Utility Workshirt to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+
+        <div class="pro" data-product-id="n8" data-group="new">
+          <img src="img/products/n8.jpg" alt="Charcoal Cuban Collar Shirt" />
+          <div class="des">
+            <span>cos</span>
+            <h5>Charcoal Cuban Collar Shirt</h5>
+            <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <h4>$62</h4>
+          </div>
+          <a href="#" class="add-cart-icon" aria-label="Add Charcoal Cuban Collar Shirt to cart"><i class="fal fa-shopping-cart cart"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="pagination" class="section-p1">
+      <a href="#" class="active" data-page="all">All</a>
+      <a href="#" data-page="1">1</a>
+      <a href="#" data-page="2">2</a>
+      <a href="#" data-page="next" aria-label="Next Page"><i class="fal fa-long-arrow-alt-right"></i></a>
+    </section>
+
+    <section id="newsletter" class="section-p1 section-m1">
+      <div class="newstext">
+        <h4>Sign Up For Newsletters</h4>
+        <p>Get E-mail updates about our latest shop and <span>special offers.</span></p>
+      </div>
+      <form class="form newsletter-form" novalidate>
+        <input type="email" placeholder="Your email address" required />
+        <button type="submit" class="normal">Sign Up</button>
+      </form>
+    </section>
+
+    <footer class="section-p1">
+      <div class="col">
+        <img class="logo" src="img/logo.png" alt="Magi Ecommerce Logo" />
+        <h4>Contact</h4>
+        <p><strong>Address: </strong>562 Wellington Road, Street 32, Hossana</p>
+        <p><strong>Phone: </strong>+251 993 426 226</p>
+        <p><strong>Hours: </strong>10:00 - 18:00, Mon - Sat</p>
+        <div class="follow">
+          <h4>Follow us</h4>
+          <div class="icon">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <h4>About</h4>
+        <a href="about.html">About Us</a>
+        <a href="about.html">Delivery Information</a>
+        <a href="about.html">Privacy Policy</a>
+        <a href="about.html">Terms &amp; Conditions</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="col">
+        <h4>My Account</h4>
+        <a href="contact.html">Sign In</a>
+        <a href="cart.html">View Cart</a>
+        <a href="shop.html">My Wishlist</a>
+        <a href="cart.html">Track My Order</a>
+        <a href="contact.html">Help</a>
+      </div>
+      <div class="col install">
+        <h4>Install App</h4>
+        <p>From App Store or Google Play</p>
+        <div class="row">
+          <img src="img/pay/app.jpg" alt="Download on the App Store" />
+          <img src="img/pay/play.jpg" alt="Get it on Google Play" />
+        </div>
+        <p>Secured Payment Gateways</p>
+        <img src="img/pay/pay.png" alt="Accepted Payment Methods" />
+      </div>
+      <div class="copyright">
+        <p>&copy; 2026, Magi etc - HTML CSS Ecommerce Template</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
